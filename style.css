@@ -76,6 +76,19 @@ code {
     background: #f9f9f9;
     border-radius: 4px;
 }
+.video-container {
+    margin: 20px 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.video-container video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    background: #000;
+}
 .search-result h3 { margin: 0 0 5px 0; }
 .search-result h3 a { color: #2c3e50; text-decoration: none; }
 .search-result h3 a:hover { color: #e74c3c; }
